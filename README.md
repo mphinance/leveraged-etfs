@@ -1,5 +1,12 @@
 # Leveraged ETFs, Long and Short, Mapped to the Underlying
 
+> [!IMPORTANT]
+> **This list now lives in [TickerTrace](https://tickertrace.pro/leveraged), re-priced every night.**
+> This repo is a frozen copy from Nov 19, 2026. For current picks use
+> [tickertrace.pro/leveraged](https://tickertrace.pro/leveraged), the "Trade it levered" card on any
+> stock page (e.g. [MU](https://tickertrace.pro/stocks/MU)), the API
+> (`https://api.tickertrace.pro/api/v1/leveraged/MU`) or the `get_leveraged_etfs` MCP tool.
+
 One pick per side per underlying: the fund with the highest average daily dollar volume over the last 20 sessions (as of Nov 19, 2026). Leverage 1.5x or more either way. 574 long funds, 120 short funds, 315 underlyings.
 
 ![Leveraged ETF map](map.png)
